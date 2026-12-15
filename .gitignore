@@ -1,0 +1,24 @@
+# Bağımlılıklar ve derleme çıktıları
+node_modules/
+.next/
+dist/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Gizli bilgiler — ASLA Git'e eklemeyin
+.env
+.env.*
+!.env.example
+!apps/web/.env.example
+infra/mosquitto/certs/
+infra/mosquitto/passwd
+
+# Yerel veritabanı (PGlite) ve test çıktıları
+data/
+apps/server/data/
+test-results/
+playwright-report/
+
+# İşletim sistemi
+.DS_Store

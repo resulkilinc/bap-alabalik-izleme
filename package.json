@@ -1,0 +1,37 @@
+{
+  "name": "bap-alabalik-izleme",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Kahramanmaraş alabalık yetiştiriciliği için IoT tabanlı su kalitesi izleme ve erken uyarı sistemi",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "dev": "npm run dev --workspace @bap/server & npm run dev --workspace @bap/web",
+    "dev:web": "npm run dev --workspace @bap/web",
+    "dev:server": "npm run dev --workspace @bap/server",
+    "build": "npm run build --workspace @bap/server && npm run build --workspace @bap/web",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "test": "vitest run",
+    "test:e2e": "npm run test:e2e --workspace @bap/web",
+    "simulate": "npm run simulate --workspace @bap/server",
+    "start": "npm run start --workspace @bap/server & npm run start --workspace @bap/web"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "^10.0.0",
+    "eslint": "^10.0.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.3",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^5.1.2"
+  }
+}

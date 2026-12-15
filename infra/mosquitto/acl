@@ -1,0 +1,6 @@
+# Arka uç: tüm cihaz telemetrisini okur
+user ingest
+topic read bap/trout/+/telemetry
+
+# Her cihaz yalnızca kendi topic'ine yazar (kullanıcı adı = cihaz kimliği)
+pattern write bap/trout/%u/telemetry
